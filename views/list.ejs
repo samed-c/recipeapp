@@ -1,0 +1,39 @@
+
+   
+
+   
+       <% include ../views/header %>
+
+   
+   
+   
+   
+   
+    <h1 style="margin-left:1%">Recipe List</h1>
+<hr>
+<div class="jumbotron row text-center text-lg-left">
+
+
+    
+    <% recipes.forEach(function(record,rowNumber){
+        %>
+        <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12">
+    
+  
+        <a href="<%=host%><%=directory%>show/<%=record._id %>"><img width="450" height="450" src="<%=record.image %>" title="<%=record.instructions.substring(0, 35) %>.." class="img-thumbnail"> </a>
+
+
+		  <strong><%=record.title %></strong>
+	
+  </div>
+
+	     <%
+	     }) 
+	     %>
+</div>
+
+
+
+</body>
+</html>
+
